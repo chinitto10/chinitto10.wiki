@@ -6,4 +6,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 [Explicación del proyecto](./proyecto)
 
-[Documentación] (./Documentación)
+[Documentación](./Documentación)
